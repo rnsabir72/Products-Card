@@ -1,0 +1,71 @@
+body {
+background: conic-gradient(from 0deg at 50% 50%, red, yellow, green, blue, red);
+
+}
+.app-container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.main-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.products-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card-component {
+  border: 1px solid #e0e0e0;
+  padding: 15px;
+  margin: 10px;
+  width: 220px;
+  border-radius: 8px;
+  box-shadow: 0 12px 12px rgba(0, 0, 0, 0.9);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.card-image {
+  width: 70%;
+  height: 80px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  margin-left: 28px;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.card-description {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #000000;
+  flex-grow: 1;
+}
+
+.card-price {
+  margin: 0;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.card-category,
+.card-stock {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #000000;
+}
